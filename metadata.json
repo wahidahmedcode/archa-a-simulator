@@ -1,0 +1,6 @@
+{
+  "name": "Aeterna Portfolio Simulator",
+  "description": "A high-end, futuristic real estate portfolio rebalancing simulator merging architectural precision with digital luxury and AI-driven insights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
